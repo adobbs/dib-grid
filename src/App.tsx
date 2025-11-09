@@ -176,7 +176,7 @@ function App() {
               Mantine Table with Chart Components
             </Title>
             <Text c="dimmed" size="lg">
-              Extended Mantine v8.3.7 Table with inline charts - similar to AG Grid sparklines
+              Extended Mantine v8.3.7 Table with inline charts for data visualization
             </Text>
           </div>
 

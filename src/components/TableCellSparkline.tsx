@@ -13,7 +13,7 @@ export interface TableCellSparklineProps {
 
 /**
  * TableCellSparkline - A mini sparkline chart component designed to fit within table cells.
- * Similar to AG Grid sparklines, perfect for showing trends in tabular data.
+ * Perfect for showing trends in tabular data.
  *
  * @example
  * ```tsx

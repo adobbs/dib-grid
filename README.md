@@ -1,10 +1,10 @@
 # dib-grid
 
-Extended Mantine v8.3.7 Table with integrated chart components - Similar to AG Grid sparklines.
+Extended Mantine v8.3.7 Table with integrated chart components.
 
 ## Overview
 
-**dib-grid** provides a set of React components that seamlessly integrate charts into Mantine tables, allowing you to display inline visualizations similar to AG Grid's sparklines. Perfect for dashboards, financial data, analytics, and any tabular data that benefits from visual trends.
+**dib-grid** provides a set of React components that seamlessly integrate charts into Mantine tables, allowing you to display inline visualizations within your data tables. Perfect for dashboards, financial data, analytics, and any tabular data that benefits from visual trends.
 
 ## Features
 
@@ -275,7 +275,6 @@ Contributions are welcome! Feel free to open issues or submit pull requests.
 - [Mantine Documentation](https://mantine.dev/)
 - [Mantine Table](https://mantine.dev/core/table/)
 - [Mantine Charts](https://mantine.dev/charts/getting-started/)
-- [AG Grid Sparklines](https://www.ag-grid.com/react-data-grid/sparklines/) (inspiration)
 
 ## Acknowledgments
 
