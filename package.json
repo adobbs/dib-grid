@@ -1,0 +1,45 @@
+{
+  "name": "dib-grid",
+  "version": "1.0.0",
+  "description": "Extended Mantine Table with integrated chart components",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "mantine",
+    "table",
+    "charts",
+    "react",
+    "typescript"
+  ],
+  "author": "Andy Dobbs",
+  "license": "MIT",
+  "dependencies": {
+    "@mantine/core": "8.3.7",
+    "@mantine/charts": "8.3.7",
+    "@mantine/hooks": "8.3.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@typescript-eslint/eslint-plugin": "^8.18.2",
+    "@typescript-eslint/parser": "^8.18.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.18.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.16",
+    "postcss": "^8.4.49",
+    "postcss-preset-mantine": "^1.17.0",
+    "postcss-simple-vars": "^7.0.1",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7"
+  }
+}
